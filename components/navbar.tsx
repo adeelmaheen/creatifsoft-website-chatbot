@@ -48,9 +48,7 @@ export function Navbar() {
               alt="Creatif Soft"
               className="h-10 object-contain transition-all"
             />
-            <span className={cn("text-xl font-bold hidden sm:inline", isScrolled ? "text-primary" : "text-white")}>
-              Creatif Soft
-            </span>
+          
           </Link>
 
           <div className="hidden lg:flex items-center gap-4">
@@ -95,13 +93,13 @@ export function Navbar() {
         </div>
 
         {isOpen && (
-          <div className="py-4 border-t border-border bg-white">
+          <div className="py-4 border-t border-border text-center justify-center ">
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-foreground hover:text-primary transition-colors px-4 py-2"
+                  className="text-sm font-medium text-white hover:text-primary transition-colors px-4 py-2"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
